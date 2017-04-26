@@ -1,2 +1,2 @@
 Welcome to the PracedruDesign wiki!
-![PracedruDesign application](https://dl.dropboxusercontent.com/content_link/bA22Uskgapyg0ihuqHYhWIWwXQrhM9uRWSDMPzV1c1VJlFUyA12z3hX84gpIfctv/file)
+![PracedruDesign application](https://www.dropbox.com/s/qj4qdrywsnkfa9m/Screenshot%20from%202017-04-27%2000-32-06.png?raw=1)
