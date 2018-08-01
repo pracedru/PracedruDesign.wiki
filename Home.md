@@ -4,6 +4,6 @@ Welcome to the PracedruDesign wiki!
 This program aims to deliver 
 * A parametric and feature based CAD program
 * A calculation and analysis Sheet writer
-* A FEM analysis tool
+* A FEM/CFD and other numerical analysis tool
 * A report generation tool
 
